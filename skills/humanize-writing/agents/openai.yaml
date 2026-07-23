@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize Writing"
+  short_description: "Remove formulaic AI-style writing patterns"
+  default_prompt: "Use $humanize-writing to revise this draft so it sounds natural while preserving its meaning."

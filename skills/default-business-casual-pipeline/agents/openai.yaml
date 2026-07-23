@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Casual Writing Pipeline"
+  short_description: "Humanize prose, then apply the default voice"
+  default_prompt: "Use $default-business-casual-pipeline to humanize this draft and then apply the default business-casual voice."
