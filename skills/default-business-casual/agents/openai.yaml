@@ -1,0 +1,4 @@
+interface:
+  display_name: "Default Business Casual"
+  short_description: "Apply a direct, practical business-casual voice"
+  default_prompt: "Use $default-business-casual to rewrite this draft in a direct, practical business-casual voice."

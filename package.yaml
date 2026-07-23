@@ -1,0 +1,22 @@
+id: default_business_casual
+name: Default Business Casual
+description: Portable Agent Skills for humanizing AI-assisted drafts and applying an adaptable writing voice.
+version: 0.1.0
+license: MIT
+format: agent-skills
+skills:
+  - name: humanize-writing
+    role: stage-1
+  - name: default-business-casual
+    role: stage-2
+  - name: default-business-casual-pipeline
+    role: orchestrator
+pipeline:
+  - humanize-writing
+  - default-business-casual
+compatibility:
+  codex: native-skill
+  claude: native-agent-skill
+  hermes: native-agent-skill
+  openclaw: native-agent-skill
+  chatgpt: instructions-and-knowledge-adapter
